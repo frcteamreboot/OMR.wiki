@@ -1,0 +1,3 @@
+Welcome to the FRC Team Reboot OMR wiki!
+
+Instructions and tips for contributing and using Asciidoc and Git will go here.
